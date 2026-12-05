@@ -15,10 +15,10 @@
   },
   "packageManager": "pnpm@8.6.12",
   "devDependencies": {
-    "@slack/web-api": "8.5.0",
+    "@slack/web-api": "8.6.0",
     "@types/node": "26.6.11",
     "dotenv": "18.0.10",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "typescript": "7.0.2"
   }
 }
