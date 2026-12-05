@@ -6,8 +6,8 @@ settings:
 
 devDependencies:
   '@slack/web-api':
-    specifier: 8.5.0
-    version: 8.5.0
+    specifier: 8.6.0
+    version: 8.6.0
   '@types/node':
     specifier: 26.6.11
     version: 26.6.11
@@ -15,8 +15,8 @@ devDependencies:
     specifier: 18.0.10
     version: 18.0.10
   prettier:
-    specifier: 3.10.1
-    version: 3.10.1
+    specifier: 3.10.2
+    version: 3.10.2
   typescript:
     specifier: 7.0.2
     version: 7.0.2
@@ -35,8 +35,8 @@ packages:
     engines: {node: '>= 20', npm: '>=9.6.4'}
     dev: true
 
-  /@slack/web-api@8.5.0:
-    resolution: {integrity: sha512-mbqNGN/geNqV4j0VB8pq/HR5RA2KpvwPxuSe3Y0VZtel9b419hZNeIyEx4aluuIaxXSEhEZiFnp0QniBsk8/SA==}
+  /@slack/web-api@8.6.0:
+    resolution: {integrity: sha512-D4s7vNgU2bT28+GM64cYkDIAWYxsArxQlZZVhQr38fuzVPBCFIc0XhjkH3qcakOnpj+fjtDKGcMMDoIUOIiNJQ==}
     engines: {node: '>= 20', npm: '>=9.6.4'}
     dependencies:
       '@slack/logger': 5.0.0
@@ -285,8 +285,8 @@ packages:
       p-finally: 1.0.0
     dev: true
 
-  /prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  /prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
     dev: true
